@@ -16,6 +16,8 @@ npx agentwatch setup   # 이 컴퓨터의 에이전트를 감지하고 hook 설�
 npx agentwatch         # 수신기 시작 → http://127.0.0.1:36363/
 ```
 
+![상태 페이지](docs/images/demo.gif)
+
 - **모든 에이전트에 하나의 프로토콜**: 고유 이벤트를 `idle` / `thinking` / `working` / `notification` / `attention` / `error` 등으로 정규화
 - **가벼움**: 수신기는 약 250줄의 Node 코드. Electron 불필요, 런타임 의존성은 `jsonc-parser` 하나
 - **안전한 설치 스크립트**: 자신이 추가한 항목만 추가·삭제하고 기존의 다른 hook은 건드리지 않습니다
@@ -59,8 +61,6 @@ npx agentwatch status                # 현재 세션을 터미널에 출력
 일부 에이전트(Codex, ZCode 등)는 재시작하거나 에이전트 안에서 hook을 한 번 승인해야 적용되며, 필요한 다음 단계는 `setup`이 알려 줍니다. `npx`로 실행하면 `setup`이 먼저 AgentWatch를 `~/.agentwatch/app`에 복사하므로, npx 캐시가 정리되어도 hook이 계속 동작합니다. 전역 설치(`npm i -g agentwatch`)도 같은 방식으로 사용할 수 있습니다.
 
 이후 평소처럼 에이전트를 사용하고 http://127.0.0.1:36363/ 을 엽니다.
-
-![상태 페이지](docs/images/status-page.png)
 
 ### 전체 명령어
 

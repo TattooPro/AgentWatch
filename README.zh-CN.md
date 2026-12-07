@@ -16,6 +16,8 @@ npx agentwatch setup   # 检测本机装了哪些 agent，并安装对应的 hoo
 npx agentwatch         # 启动接收端 → http://127.0.0.1:36363/
 ```
 
+![状态页](docs/images/demo.gif)
+
 - **所有 agent 一套协议**：各家原生事件统一成 `idle` / `thinking` / `working` / `notification` / `attention` / `error` 等状态
 - **足够轻**：接收端约 250 行 Node 代码，不依赖 Electron，运行时依赖只有 `jsonc-parser`
 - **安装器安全**：只增删自己写入的条目，不会动你已有的其他 hook
@@ -58,9 +60,7 @@ npx agentwatch status                # 在终端里查看当前会话
 
 部分 agent（Codex、ZCode 等）装完后需要重启 agent，或在 agent 里批准一次 hook 才会生效，`setup` 会把这些后续步骤打印出来。通过 `npx` 运行时，`setup` 会先把 AgentWatch 复制到 `~/.agentwatch/app`，这样 npx 缓存被清理后 hook 也不会失效。全局安装（`npm i -g agentwatch`）同样可以。
 
-然后正常使用 agent，打开 http://127.0.0.1:36363/：
-
-![状态页](docs/images/status-page.png)
+然后正常使用 agent，打开 http://127.0.0.1:36363/ 就能实时看到所有会话（效果见顶部动图）。
 
 ### 全部命令
 

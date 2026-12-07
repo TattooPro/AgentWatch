@@ -16,6 +16,8 @@ npx agentwatch setup   # detect the agents on this machine and install their hoo
 npx agentwatch         # start the receiver → http://127.0.0.1:36363/
 ```
 
+![status page](docs/images/demo.gif)
+
 - **One protocol for every agent**: native events become `idle` / `thinking` / `working` / `notification` / `attention` / `error` / ...
 - **Tiny**: a ~250-line Node HTTP receiver, no Electron, one runtime dependency (`jsonc-parser`).
 - **Safe installers**: they only add or remove entries they own and leave your other hooks untouched.
@@ -58,9 +60,7 @@ npx agentwatch status                # print current sessions in the terminal
 
 Some agents (Codex, ZCode, ...) need a restart, or a one-time hook approval inside the agent, before the hooks take effect; `setup` prints these next steps. When run through `npx`, `setup` first copies AgentWatch to `~/.agentwatch/app` so the registered hooks keep working after the npx cache is cleaned. A global install (`npm i -g agentwatch`) works the same way.
 
-Use your agents as usual and open http://127.0.0.1:36363/:
-
-![status page](docs/images/status-page.png)
+Use your agents as usual and open http://127.0.0.1:36363/ to see every session live (the animation at the top).
 
 ### All commands
 

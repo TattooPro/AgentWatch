@@ -16,6 +16,8 @@ npx agentwatch setup   # このマシンのエージェントを検出して hoo
 npx agentwatch         # レシーバーを起動 → http://127.0.0.1:36363/
 ```
 
+![ステータスページ](docs/images/demo.gif)
+
 - **すべてのエージェントで同じプロトコル**：固有のイベントを `idle` / `thinking` / `working` / `notification` / `attention` / `error` などに正規化
 - **軽量**：レシーバーは約 250 行の Node コード。Electron 不要、実行時の依存は `jsonc-parser` のみ
 - **安全なインストーラー**：自分が書き込んだエントリだけを追加・削除し、既存の他の hook には触れません
@@ -59,8 +61,6 @@ npx agentwatch status                # 現在のセッションをターミナ�
 一部のエージェント（Codex、ZCode など）は、再起動するかエージェント内で hook を 1 回承認する必要があります。必要な手順は `setup` が表示します。`npx` 経由で実行した場合、`setup` はまず AgentWatch を `~/.agentwatch/app` にコピーするので、npx のキャッシュが消えても hook は動き続けます。グローバルインストール（`npm i -g agentwatch`）でも同様に使えます。
 
 あとは普段どおりエージェントを使い、http://127.0.0.1:36363/ を開きます。
-
-![ステータスページ](docs/images/status-page.png)
 
 ### コマンド一覧
 

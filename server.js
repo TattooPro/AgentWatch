@@ -99,6 +99,7 @@ function createAgentWatchServer(options = {}) {
       sourcePid: evt.source_pid || prev.sourcePid || null,
       subagentId: evt.subagent_id || null,
       contextUsage: evt.context_usage || prev.contextUsage || null,
+      startedAt: prev.startedAt || Date.now(),
       updatedAt: Date.now(),
     };
     sessions.set(key, session);
