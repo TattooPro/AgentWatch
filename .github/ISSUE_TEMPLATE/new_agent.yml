@@ -1,0 +1,33 @@
+name: Support a new agent
+description: Request (or offer to build) an integration for another AI coding agent
+labels: [new-agent]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Agent name and link
+    validations:
+      required: true
+  - type: dropdown
+    id: mechanism
+    attributes:
+      label: Extension mechanism
+      description: How can external code observe this agent?
+      options:
+        - Command hooks (config file)
+        - Plugin / extension API
+        - Local log or session files only
+        - None that I know of
+    validations:
+      required: true
+  - type: textarea
+    id: docs
+    attributes:
+      label: Docs and event list
+      description: Links to the hook/plugin docs, config file location, and which lifecycle events exist.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution
+      options:
+        - label: I can help test or open a pull request

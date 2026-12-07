@@ -1,0 +1,108 @@
+{
+  "name": "agentwatch",
+  "version": "0.1.0",
+  "description": "One status API for 30 AI coding agents (Claude Code, Codex, Cursor, Gemini, Copilot, Kimi, Qwen, opencode...) via hooks/plugins and a tiny local HTTP receiver.",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TattooPro/AgentWatch.git"
+  },
+  "homepage": "https://github.com/TattooPro/AgentWatch#readme",
+  "bugs": {
+    "url": "https://github.com/TattooPro/AgentWatch/issues"
+  },
+  "type": "commonjs",
+  "main": "server.js",
+  "bin": {
+    "agentwatch": "bin/agentwatch.js"
+  },
+  "files": [
+    "bin/",
+    "agents/",
+    "hooks/",
+    "src/",
+    "server.js",
+    "examples/",
+    "docs/",
+    "README*.md",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "ai-agent",
+    "coding-agent",
+    "claude-code",
+    "codex",
+    "cursor",
+    "gemini-cli",
+    "copilot",
+    "opencode",
+    "hooks",
+    "status",
+    "monitoring"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node bin/agentwatch.js setup",
+    "check": "node scripts/check-load.js",
+    "test": "node scripts/check-load.js && node scripts/smoke-test.js",
+    "install:claude-hooks": "node hooks/install.js",
+    "uninstall:claude-hooks": "node hooks/uninstall.js",
+    "install:codex-hooks": "node hooks/codex-install.js",
+    "uninstall:codex-hooks": "node hooks/codex-install.js --uninstall",
+    "install:copilot-hooks": "node hooks/copilot-install.js",
+    "install:gemini-hooks": "node hooks/gemini-install.js",
+    "install:antigravity-hooks": "node hooks/antigravity-install.js",
+    "install:cursor-hooks": "node hooks/cursor-install.js",
+    "install:kiro-hooks": "node hooks/kiro-install.js",
+    "install:kiro-desktop-hooks": "node hooks/kiro-desktop-install.js",
+    "uninstall:kiro-desktop-hooks": "node hooks/kiro-desktop-install.js --uninstall",
+    "install:kirocrew-hooks": "node hooks/kirocrew-install.js",
+    "uninstall:kirocrew-hooks": "node hooks/kirocrew-install.js --uninstall",
+    "install:kimi-hooks": "node hooks/kimi-install.js",
+    "install:qwen-hooks": "node hooks/qwen-code-install.js",
+    "install:zcode-hooks": "node hooks/zcode-install.js",
+    "uninstall:zcode-hooks": "node hooks/zcode-install.js --uninstall",
+    "install:codewhale-hooks": "node hooks/codewhale-install.js",
+    "uninstall:codewhale-hooks": "node hooks/codewhale-install.js --uninstall",
+    "install:codebuddy-hooks": "node hooks/codebuddy-install.js",
+    "install:opencode-plugin": "node hooks/opencode-install.js",
+    "install:pi-extension": "node hooks/pi-install.js",
+    "uninstall:pi-extension": "node hooks/pi-install.js --uninstall",
+    "install:omp-extension": "node hooks/omp-install.js",
+    "uninstall:omp-extension": "node hooks/omp-install.js --uninstall",
+    "install:openclaw-plugin": "node hooks/openclaw-install.js",
+    "uninstall:openclaw-plugin": "node hooks/openclaw-install.js --uninstall",
+    "install:mimocode-plugin": "node hooks/mimocode-install.js",
+    "uninstall:mimocode-plugin": "node hooks/mimocode-install.js --uninstall",
+    "install:hermes-plugin": "node hooks/hermes-install.js",
+    "uninstall:hermes-plugin": "node hooks/hermes-install.js --uninstall",
+    "install:qoder-hooks": "node hooks/qoder-install.js",
+    "uninstall:qoder-hooks": "node hooks/qoder-install.js --uninstall",
+    "install:reasonix-hooks": "node hooks/reasonix-install.js",
+    "uninstall:reasonix-hooks": "node hooks/reasonix-install.js --uninstall",
+    "install:qoderwork-hooks": "node hooks/qoderwork-install.js",
+    "uninstall:qoderwork-hooks": "node hooks/qoderwork-install.js --uninstall",
+    "install:qwenwork-hooks": "node hooks/qwenwork-install.js",
+    "uninstall:qwenwork-hooks": "node hooks/qwenwork-install.js --uninstall",
+    "install:traecode-hooks": "node hooks/traecode-install.js",
+    "uninstall:traecode-hooks": "node hooks/traecode-install.js --uninstall",
+    "install:workbuddy-hooks": "node hooks/workbuddy-install.js",
+    "uninstall:workbuddy-hooks": "node hooks/workbuddy-install.js --uninstall",
+    "install:grok-hooks": "node hooks/grok-install.js",
+    "uninstall:grok-hooks": "node hooks/grok-install.js --uninstall",
+    "install:minimax-hooks": "node hooks/minimax-install.js",
+    "uninstall:minimax-hooks": "node hooks/minimax-install.js --uninstall",
+    "install:dsh": "node hooks/dsh-install.js",
+    "uninstall:dsh": "node hooks/dsh-install.js --uninstall",
+    "cleanup:integrations": "node hooks/cleanup-integrations.js --apply"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "jsonc-parser": "^3.3.1"
+  },
+  "optionalDependencies": {
+    "koffi": "2.16.3"
+  }
+}

@@ -1,0 +1,7 @@
+# AgentWatch discovers the active localhost port from ~/.agentwatch/runtime.json and
+# verifies the server identity. No fixed port or remote URL is configurable.
+
+- insert:
+    - id: agentwatch-bridge
+      name: '@dsh-external/dsh-agentwatch-bridge'
+      config: {}

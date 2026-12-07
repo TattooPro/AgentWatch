@@ -1,0 +1,31 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and version
+      placeholder: "Claude Code 2.1.300"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: OS / Node.js / AgentWatch version
+      placeholder: "Windows 11 / Node 22.12 / agentwatch 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected, what you saw instead, and how to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Receiver output
+      description: Output of `agentwatch --verbose` while reproducing. Remove prompts or paths you do not want to share.
+      render: text

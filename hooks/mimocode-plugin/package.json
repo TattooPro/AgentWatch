@@ -1,0 +1,9 @@
+{
+  "name": "agentwatch-mimocode-plugin",
+  "version": "0.1.0",
+  "description": "AgentWatch plugin for mimocode — reports session/tool events to the AgentWatch desktop pet",
+  "type": "module",
+  "main": "index.mjs",
+  "private": true,
+  "license": "AGPL-3.0-only"
+}
